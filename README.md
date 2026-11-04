@@ -16,15 +16,11 @@ Three tabs — use what you need, in order:
    halves itself on out-of-memory. Upscaling *before* depth + SBS gives the
    best 3D quality.
 
-   https://github.com/user-attachments/assets/85516f4b-c329-40d6-98a7-fa3ccf4bf282
-
 2. **Depth** — pick an input folder (images, or a single video). A monocular
    depth model (Depth Anything V2 etc.) runs on your GPU and produces a depth
    map per frame: a grayscale video for video input, 16-bit depth PNGs for
    images (optionally also a slideshow video + depth video at *N* seconds per
    image and a chosen frame rate).
-
-   https://github.com/user-attachments/assets/7c46717f-299a-446d-93dc-724c26d8b7e1
 
 3. **Converter (SBS)** — pick the original content + its depth content. Each
    frame is warped per-pixel on the GPU into a left/right eye pair and encoded
@@ -32,25 +28,15 @@ Three tabs — use what you need, in order:
    original (optional). The per-eye aspect ratio is always exactly the source
    aspect ratio.
 
-   https://github.com/user-attachments/assets/55a13e07-20ac-43b7-bf11-0b875a80a6ed
-
 **▶ Run all** — one Start button for the whole chain. Tick the stages you want
 (e.g. untick Upscale if your content is already high-res), pick one input and
 one output folder, and each stage's output feeds the next automatically. Every
 stage takes its settings live from its own tab.
 
-https://github.com/user-attachments/assets/15c71142-bf26-4796-95bb-34cab83a839f
+## Demo
 
-## What comes out
-
-The four panels below play in sync, taken straight from the files the app
-wrote: the original clip, the depth map the model estimated for it, and the two
-halves of the full-SBS frame the converter produced. In a headset the bottom
-two are what each of your eyes sees. They look almost identical because they
-nearly are — each is the same frame shifted horizontally by an amount that
-grows with how near that pixel is, and that difference is the whole of the 3D.
-
-https://github.com/user-attachments/assets/69b1a34c-70ce-450c-a864-cbc06ec351b1
+The videos and screenshots live on the public page:
+[DepthConverter-App](https://github.com/mashrakiwork/DepthConverter-App).
 
 ## Quick start (new PC)
 
@@ -166,7 +152,7 @@ uv run python tools/record_demo.py depth convert
 ```
 
 It drives the shipping window, runs the real pipeline, and writes
-`demo-*.mp4`, which are uploaded to GitHub and embedded in this README by URL
+`demo-*.mp4`, which are uploaded to GitHub and embedded in the public DepthConverter-App README by URL
 rather than committed. Recording uses a throwaway settings file, so it never
 touches your own saved paths and options.
 
