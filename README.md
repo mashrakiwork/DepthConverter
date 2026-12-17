@@ -19,7 +19,7 @@
 
 <br>
 
-https://github.com/user-attachments/assets/a873e524-6b25-43cb-b816-63945ab6042c
+https://github.com/user-attachments/assets/1b1b1ad2-1cd0-4e5f-9199-d7ebd44cdc68
 
 <sub align="center">Real capture of the real app doing real work on the GPU. The middle of each job is time-lapsed, and the clip says how much real time was cut.</sub>
 
@@ -44,7 +44,7 @@ Most of what you own was never filmed in 3D. DepthConverter estimates how far aw
 
 Upscale images or a whole video with Real-ESRGAN-family models. Doing this *before* depth and stereo gives the best 3D. If your GPU runs out of memory, the tile size halves itself instead of the job crashing.
 
-https://github.com/user-attachments/assets/ca4c946c-c831-4cf9-a3dd-8aef0f9b1650
+https://github.com/user-attachments/assets/59fff82e-f240-48bf-8acd-57eabd19ee5d
 
 <br>
 
@@ -52,7 +52,7 @@ https://github.com/user-attachments/assets/ca4c946c-c831-4cf9-a3dd-8aef0f9b1650
 
 Pick a video, an image or a folder of images. A depth model runs on your GPU and produces a depth map for every frame, with smoothing so the depth doesn't flicker.
 
-https://github.com/user-attachments/assets/8ff50cb6-9586-4661-8df3-9cee5dd01080
+https://github.com/user-attachments/assets/be61aa6c-f78b-40c7-bce8-f15d79655918
 
 <br>
 
@@ -60,7 +60,7 @@ https://github.com/user-attachments/assets/8ff50cb6-9586-4661-8df3-9cee5dd01080
 
 Each frame is warped pixel by pixel on the GPU into a left and right eye pair, encoded as full or half SBS. Audio is carried over from the original.
 
-https://github.com/user-attachments/assets/0bf01231-acb4-429c-bd4b-0f7fd944b10f
+https://github.com/user-attachments/assets/8cb9a5b0-9c33-488e-b80c-e367acc2d219
 
 <br>
 
@@ -68,7 +68,7 @@ https://github.com/user-attachments/assets/0bf01231-acb4-429c-bd4b-0f7fd944b10f
 
 Taken straight from the files the app wrote: the original, the estimated depth, and the two halves of the full-SBS frame. The eye views look almost identical because they nearly are. Each is the same frame shifted by an amount that grows with how near each pixel is, and that difference is the whole of the 3D.
 
-https://github.com/user-attachments/assets/e3543d47-c8a6-4516-9b2f-8ce33dc57d87
+https://github.com/user-attachments/assets/51cb0320-259e-43d7-b14e-0551bd435f8e
 
 <br>
 
